@@ -4,7 +4,14 @@ A responsive Trello-style Kanban Task Board built with React.js, Vite, and Tailw
 
 ## 🚀 Live Demo
 
+🔗Live Website:https://kanban-task-board-wheat.vercel.app/
 
+🔗Demo Video:https://drive.google.com/file/d/1ZW7PuER-z6rqJMFsZNc8rhvxQ-AWezFU/view?usp=drive_link
+
+🔗GitHub Repository: https://github.com/sakshi192004/kanban-task-board
+
+📸 Screenshots
+![Kanban Task Board](/src/assets/screenshot.png)
 
 ## 📌 About The Project
 
