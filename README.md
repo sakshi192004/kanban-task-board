@@ -1,16 +1,72 @@
-# React + Vite
+# Kanban Task Board
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Trello-style Kanban Task Board built with React.js, Vite, and Tailwind CSS.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 About The Project
 
-## Expanding the ESLint configuration
+Kanban Task Board is a task management web application that allows users to create, manage, organize, and track tasks across three workflow stages:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- To Do
+- In Progress
+- Done
+
+The project was developed as part of Sprint 05 to understand modern React development, component architecture, state management, props, and client-side persistence.
+
+## ✨ Features
+
+### Phase 1 — Core Features
+
+- Create new tasks
+- Delete tasks
+- Move tasks between columns
+- Three-column Kanban layout
+- React state management using `useState`
+- Component-based architecture
+- Props and callback functions
+
+### Phase 2 — UI/UX & Persistence
+
+- Inline task editing
+- High, Medium, and Low priority
+- Priority-based card styling
+- Browser `localStorage` persistence
+- Responsive design
+- Tailwind CSS styling
+
+### Phase 3 — Advanced Features
+
+- Global task search
+- Real-time task filtering
+
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript
+- HTML5
+- CSS3
+- Browser localStorage
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+│   ├── Board/
+│   │   ├── KanbanBoard.jsx
+│   │   └── Column.jsx
+│   │
+│   ├── Task/
+│   │   ├── AddTask.jsx
+│   │   └── TaskCard.jsx
+│   │
+│   └── UI/
+│
+├── App.jsx
+├── main.jsx
+└── index.css
